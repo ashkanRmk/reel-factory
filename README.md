@@ -9,7 +9,7 @@ visuals, renders it and checks the result. You approve every step that matters. 
 files.
 
 It runs inside [Claude Code](https://claude.com/claude-code) or [OpenAI Codex](https://developers.openai.com/codex), on
-your own Mac. [Ghost Editor](https://github.com/kurbaitaev/ghost-editor) (MIT) is its editing and rendering engine.
+your own Mac.
 
 > **Who is this for?** Persian-speaking creators and editors comfortable with a terminal and an AI coding agent. The
 > typography, subtitles and copywriting are built for Persian (right-to-left, mixed with English terms). Other
