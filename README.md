@@ -220,6 +220,7 @@ SKILL.md         the orchestrator's instructions (both runtimes)
 - [Daily usage](docs/daily-usage.md)
 - [Claude Code setup](docs/claude-setup.md) · [Codex setup](docs/codex-setup.md) ·
   [Resuming in the other runtime](docs/cross-runtime-resume.md)
+- [Website](https://ashkanrmk.github.io/reel-factory/)
 - [Changelog](CHANGELOG.md)
 - [Ghost Editor integration](docs/GHOST-EDITOR-INTEGRATION.md) · [Creative toolkit](docs/CAPABILITIES.md)
 

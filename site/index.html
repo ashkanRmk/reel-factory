@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reel Factory: one long Persian talk in, ten finished reels out</title>
+<meta name="description" content="An open-source studio of six AI agents that turns one long Persian talking-head video into up to ten finished Instagram Reels. Runs in Claude Code or Codex, on your Mac. You approve every step.">
+<meta property="og:title" content="Reel Factory">
+<meta property="og:description" content="One long Persian talk in, ten finished reels out. Six AI agents, supervised by you.">
+<meta property="og:url" content="https://ashkanrmk.github.io/reel-factory/">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0E1830">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="importmap">{"imports": {"three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Reel Factory home">
+    <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="9" width="26" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2.2"/><rect x="11" y="4" width="10" height="24" rx="2.5" fill="#3CC8C1"/></svg>
+    <span>Reel Factory</span>
+  </a>
+  <nav aria-label="Sections">
+    <a href="#how">How it works</a>
+    <a href="#start">Get started</a>
+    <a href="https://github.com/ashkanRmk/reel-factory#documentation">Docs</a>
+  </nav>
+  <a class="btn btn-ghost nav-star" href="https://github.com/ashkanRmk/reel-factory">
+    <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+    Star
+  </a>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+   <div class="hero-text">
+    <h1>One long talk in.<br>Ten finished<br>reels out.</h1>
+    <p class="lede">Reel Factory reads your whole Persian video, finds its strongest stories and turns each into a
+      vertical reel with a hook, motion graphics, karaoke subtitles, a cover, a title and a caption. Six AI agents do
+      the work. You decide what ships.</p>
+    <div class="cta-row">
+      <a class="btn btn-primary" href="#start">Get started</a>
+      <a class="btn btn-ghost" href="https://github.com/ashkanRmk/reel-factory">View on GitHub</a>
+    </div>
+   </div>
+    <div class="reels" aria-label="Three example reels">
+      <div class="reel-col" data-c="a">
+        <div class="phone cover">
+          <div class="cover-kicker" lang="fa" dir="rtl">کار تیمی</div>
+          <p class="cover-title" lang="fa" dir="rtl">چرا <em>حواس‌پرتی</em> از کمبود وقت بدتره؟</p>
+          <span class="cover-n">01/10</span>
+        </div>
+      </div>
+      <div class="reel-col" data-c="b">
+        <div class="phone playing">
+          <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <div class="card" lang="fa" dir="rtl">ابزار ≠ نتیجه</div>
+          <p class="karaoke" lang="fa" dir="rtl" id="karaoke">این ابزار کار رو کم نمی‌کنه، شکلش رو عوض می‌کنه</p>
+        </div>
+      </div>
+      <div class="reel-col" data-c="c">
+        <div class="phone cover cover-num">
+          <div class="cover-kicker" lang="fa" dir="rtl">مدیریت محصول</div>
+          <p class="cover-big" lang="fa" dir="rtl">۳</p>
+          <p class="cover-title small" lang="fa" dir="rtl">اشتباهی که هر تیم کوچیک <em>تکرار</em> می‌کنه</p>
+          <span class="cover-n">03/10</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <figure class="source" aria-label="A one-hour source video with the moments each reel uses highlighted">
+    <div class="wrap">
+      <div class="source-head">
+        <span>talk.mp4</span><span>4K landscape, 58:40</span>
+      </div>
+      <div class="timeline" id="timeline" aria-hidden="true"></div>
+      <div class="timecodes" aria-hidden="true"><span>00:00</span><span>15:00</span><span>30:00</span><span>45:00</span><span>58:40</span></div>
+      <ul class="legend">
+        <li><i class="a"></i>Reel 1 joins 3 moments from across the talk</li>
+        <li><i class="b"></i>Reel 2 joins 2 moments</li>
+        <li><i class="c"></i>Reel 3 joins 4 moments, reordered for the hook</li>
+      </ul>
+    </div>
+  </figure>
+</section>
+
+<section class="get" aria-labelledby="get-h">
+  <div class="wrap get-grid">
+    <div>
+      <h2 id="get-h">Everything you need to post, per reel</h2>
+      <p>Delivered as files in <code>deliverables/&lt;reel&gt;/</code>. Nothing is published, uploaded or scheduled for you.</p>
+    </div>
+    <dl class="files">
+      <div><dt>reel.mp4</dt><dd>1080×1920 H.264 at the source frame rate, loudness normalised to −14 LUFS</dd></div>
+      <div><dt>cover.png</dt><dd>A faceless cover with a visual idea: 10 templates, 41 icons</dd></div>
+      <div><dt>title.txt</dt><dd>A curiosity-driven title that stays truthful to the reel</dd></div>
+      <div><dt>caption.txt</dt><dd>A short, natural Persian caption with up to five hashtags</dd></div>
+      <div><dt>subtitles.srt</dt><dd>Subtitles, plus word-level timings in <code>subtitles.words.json</code></dd></div>
+      <div><dt>analysis.json</dt><dd>The source moments, story, hooks, style, beat plan, review scores and QA</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="how" id="how" aria-labelledby="how-h">
+  <div class="wrap how-head">
+    <h2 id="how-h">A studio of six agents, and you</h2>
+    <p>Each agent has one job and starts fresh. They never share a conversation: work moves through a shared
+      workspace of versioned files, so any step can be checked, redone or resumed, even in another runtime.</p>
+  </div>
+  <div class="stage">
+    <div class="canvas-box" id="diagram" role="img" aria-label="Animated diagram: an orchestrator delegates to six agents, which hand work to each other through a shared workspace, with two approvals by you."></div>
+    <p class="ws-cap wrap">The ring underneath is the shared workspace: versioned artifacts, state and approvals.</p>
+    <div class="stage-ui wrap">
+      <ol class="steps" id="steps">
+        <li><button type="button">The orchestrator reads the workspace and delegates</button></li>
+        <li><button type="button">The strategist reads the whole transcript and proposes stories</button></li>
+        <li><button type="button">The critic challenges every scenario, independently</button></li>
+        <li><button type="button">You choose which reels to make</button></li>
+        <li><button type="button">Creative director and publishing designer work in parallel</button></li>
+        <li><button type="button">The video producer renders a preview</button></li>
+        <li><button type="button">The quality reviewer inspects the actual video</button></li>
+        <li><button type="button">You approve the preview, or ask for a change</button></li>
+        <li><button type="button">Final render and delivery</button></li>
+      </ol>
+      <button class="btn btn-ghost play" id="play" type="button" aria-pressed="true">Pause</button>
+    </div>
+    <div class="tip" id="tip" role="status" aria-live="polite"></div>
+  </div>
+  <div class="wrap roles">
+    <dl>
+      <div><dt><i style="--c:var(--tile)"></i>Content strategist</dt><dd>Finds the stories and composes each reel from several moments</dd></div>
+      <div><dt><i style="--c:var(--tile)"></i>Content critic</dt><dd>Disagrees on purpose. Never sees the strategist's own scores</dd></div>
+      <div><dt><i style="--c:var(--tile)"></i>Creative director</dt><dd>Style, timed visual beats, motion, typography, sound</dd></div>
+      <div><dt><i style="--c:var(--tile)"></i>Video producer</dt><dd>Fetches assets and runs the render engine. Never redesigns</dd></div>
+      <div><dt><i style="--c:var(--tile)"></i>Publishing designer</dt><dd>Titles, the cover and the caption</dd></div>
+      <div><dt><i style="--c:var(--tile)"></i>Quality reviewer</dt><dd>Watches the rendered reel and sends each issue to its owner</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="start" id="start" aria-labelledby="start-h">
+  <div class="wrap">
+    <h2 id="start-h">Get started in four steps</h2>
+    <p class="note">You need a Mac with Apple silicon, <a href="https://claude.com/claude-code">Claude Code</a> or
+      <a href="https://developers.openai.com/codex">Codex</a>, and <a href="https://docs.astral.sh/uv/">uv</a>.</p>
+    <ol class="cmds">
+      <li>
+        <h3>Install Ghost Editor, the rendering engine</h3>
+        <p>Then follow its <a href="https://github.com/kurbaitaev/ghost-editor/blob/main/docs/INSTALL.md">install guide</a> for FFmpeg, Node and Chrome.</p>
+        <div class="code"><pre><code>git clone https://github.com/kurbaitaev/ghost-editor ~/.claude/skills/ghost-editor</code></pre><button type="button" class="copy">Copy</button></div>
+      </li>
+      <li>
+        <h3>Install Reel Factory</h3>
+        <div class="code"><pre><code>git clone https://github.com/ashkanRmk/reel-factory ~/reel-factory
+cd ~/reel-factory
+uv venv --python 3.12 .venv
+uv pip install --python .venv mlx-whisper numpy opencv-python-headless playwright pytest pillow
+git -C ~/.claude/skills/ghost-editor apply "$PWD/upstream/ghost-editor-fps.patch"</code></pre><button type="button" class="copy">Copy</button></div>
+      </li>
+      <li>
+        <h3>Make it a skill your agent can find</h3>
+        <p>For Codex, trust the folder instead (<a href="https://github.com/ashkanRmk/reel-factory/blob/main/docs/codex-setup.md">Codex setup</a>).</p>
+        <div class="code"><pre><code>ln -s "$PWD" ~/.claude/skills/reel-factory
+bin/rf adapters check</code></pre><button type="button" class="copy">Copy</button></div>
+      </li>
+      <li>
+        <h3>Open your agent in the folder and ask</h3>
+        <div class="say">
+          <p class="you">Make reels from ~/Movies/my-talk.mp4</p>
+          <p class="it">It transcribes locally, proposes scenarios and waits for your choice.</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="talk" aria-labelledby="talk-h">
+  <div class="wrap talk-grid">
+    <div>
+      <h2 id="talk-h">Then just say what you want</h2>
+      <p>Each request goes to the agent that owns that part, and only what depends on it is redone. A new cover never
+        re-renders the video.</p>
+    </div>
+    <ul class="asks">
+      <li><q>Improve the hook of reel 3</q><span>Strategist rewrites it, the critic re-checks, a new preview renders</span></li>
+      <li><q>Redesign the cover of reel 7</q><span>Publishing designer. Only the cover is rendered again</span></li>
+      <li><q>Make reel 5 visually more creative</q><span>Creative director</span></li>
+      <li><q>Never use emojis in captions</q><span>Saved as a standing preference</span></li>
+      <li><q>Resume the latest project</q><span>Continues where it stopped, in Claude Code or Codex</span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="promise" aria-labelledby="promise-h">
+  <div class="wrap">
+    <h2 id="promise-h">What it will and won't do</h2>
+    <ul class="promises">
+      <li><b>Never publishes.</b> You get files. Posting is yours.</li>
+      <li><b>Keeps your video on your Mac.</b> Transcription and rendering are local. The agents see transcript text and sampled frames through your Claude or Codex account.</li>
+      <li><b>Asks before it matters.</b> Supervised by default: you choose the scenarios and approve every preview.</li>
+      <li><b>Leaves the picture as shot.</b> No generated faces, no fake grading.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="star" aria-labelledby="star-h">
+  <div class="wrap star-inner">
+    <svg class="star-mark" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+    <h2 id="star-h">If it saves you an afternoon of editing, give it a star</h2>
+    <p>Stars help other Persian creators find the project. Issues and pull requests are welcome too.</p>
+    <a class="btn btn-saffron" href="https://github.com/ashkanRmk/reel-factory" id="star-btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.5l2.9 6 6.6.9-4.8 4.6 1.2 6.5L12 17.4l-5.9 3.1 1.2-6.5L2.5 9.4l6.6-.9z"/></svg>
+      Star on GitHub<span class="count" id="stars" hidden></span>
+    </a>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-inner">
+    <p>Reel Factory is open source under the <a href="https://github.com/ashkanRmk/reel-factory/blob/main/LICENSE">MIT License</a>.
+      Rendering by <a href="https://github.com/kurbaitaev/ghost-editor">Ghost Editor</a>. Fonts: Estedad and Inter (OFL).</p>
+    <p><a href="https://github.com/ashkanRmk/reel-factory/releases">Releases</a> <a href="https://github.com/ashkanRmk/reel-factory/blob/main/CHANGELOG.md">Changelog</a> <a href="https://github.com/ashkanRmk/reel-factory/issues">Issues</a></p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+<script type="module" src="diagram.js"></script>
+</body>
+</html>
