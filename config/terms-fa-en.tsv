@@ -1,0 +1,83 @@
+# Transcript normalization: Whisper transliterates English tech terms into Persian
+# script. Each line: <persian-script pattern (regex)>\t<replacement>
+# Applied in order, on word boundaries, to segment text only (word timings stay raw).
+# The raw transcript is always kept (transcript.raw.txt). Extend this per channel.
+هپی دیویلوپر	Happy Developer
+کود ادیتور	code editor
+کود بیس(?:ی|ها)?	codebase
+کود ?نویسی(?:ه)?	کدنویسی
+کودارو	کدها رو
+کود	کد
+دیباگینگ	debugging
+ترابل ?شوتینگ(?:و)?	troubleshooting
+پرامت(?:ی)?	prompt
+ای ?آی	AI
+ایهای	AI
+بکن تو فرانتن	backend، frontend
+تکنیکال دیت	technical debt
+اسکوپ	scope
+کراد(?:ارو|ا)?	CRUD
+داشت ?بورد|دشبورد|دشتورد(?:ت)?	dashboard
+پیجینشن	pagination
+اپتومیزیشن	optimization
+ریفکتورینگ	refactoring
+ریفکتور(?:ش)?	refactor
+روی فکتور	refactor
+گرینفیلد	greenfield
+آر ?اندی|آراندی|آرندی	R&D
+لو تست	load test
+اسموک تست	smoke test
+پوستکرس	PostgreSQL
+کاساندر(?:ا)?	Cassandra
+کلیک هاوس	ClickHouse
+ریدیس	Redis
+ریال ?تایم	real-time
+سیگنال آر	SignalR
+ویب سوکت	WebSocket
+اس اس ای	SSE
+اوور انجینیرینگ	over-engineering
+سلوشن آرژی تک|سلوشین آرشتک	solution architect
+اکسافر انجینیر	software engineer
+تک لید	tech lead
+دیولوپر(?:ی)?	developer
+دیدلائن|دیدلاین(?:ه)?	deadline
+لگسی(?:ه)?	legacy
+CICD	CI/CD
+C شارپ|سی شارپ	C#
+جابا|جوا	Java
+گاربش کالکتور	garbage collector
+آتنتیکشن	authentication
+پرمیشن	permission
+رول بیس	role-based
+آر بک	RBAC
+ملتی تننت(?:ش)?	multi-tenant
+ارگانیزیشن پالیسی(?:ار)?	organization policy
+آدیت لاگ(?:ی)?	audit log
+او آیدیسی(?:ه)?	OIDC
+مشین توکن(?:ی)?	machine token
+فیزیبلیتی	feasibility
+فیزیبل	feasible
+اسپایک	spike
+اسپرینت(?:تون)?	sprint
+ایجنت	agent
+هوم ?لپ|هوملاب	homelab
+نویدروم	Navidrome
+ساب استریمر	Substreamer
+امپریفای|امپرفای	Amperfy
+جیلیفین	Jellyfin
+آدیو بوک شلف	Audiobookshelf
+سپادیفای|اسپاتیفای|سپاتیفای	Spotify
+سلف ?هاست(?:ش)?	self-host
+اوپن سورس	open source
+سیستم دیزاین	system design
+آرکی تکچر	architecture
+سافت اسکیو?ی?	soft skill
+لیدرشیب	leadership
+تیم وورد	teamwork
+ریاکت	React
+دست بیزن کور	.NET Core
+پی ایچ پی	PHP
+سپرینگ	Spring
+اکتیو لرنر	active learner
+ریپلیس	replace
+برامیسی|برمیسی|برامرسی|برمونویسی	برنامه‌نویسی

@@ -1,0 +1,72 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/asset-requests@1",
+ "type": "object",
+ "required": [
+  "requests"
+ ],
+ "properties": {
+  "requests": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "beat",
+     "what",
+     "why",
+     "kind"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "beat": {
+      "type": "string"
+     },
+     "what": {
+      "type": "string",
+      "minLength": 1
+     },
+     "why": {
+      "type": "string",
+      "minLength": 1
+     },
+     "kind": {
+      "enum": [
+       "photo",
+       "screenshot",
+       "footage",
+       "illustration",
+       "icon",
+       "svg",
+       "diagram",
+       "archival",
+       "code",
+       "ui"
+      ]
+     },
+     "search": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "source_hint": {
+      "type": "string"
+     },
+     "license_need": {
+      "type": "string"
+     },
+     "fallback": {
+      "type": "string"
+     },
+     "required": {
+      "type": "boolean"
+     }
+    }
+   }
+  }
+ }
+}

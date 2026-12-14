@@ -1,0 +1,16 @@
+diff --git a/scripts/finals.py b/scripts/finals.py
+index d9bb358..dfc07e2 100644
+--- a/scripts/finals.py
++++ b/scripts/finals.py
+@@ -219,7 +219,10 @@ def render(r, force=False, no_music=True):
+     t0 = time.time()
+     if not hf_render(r, "delivery", master, log):
+         return print(f"FAILED render {r['name']} (see {log})")
+-    vf = "fps=30,format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv"
++    # keep the composition's own rate (render_report checks the build fps): a 25 fps build forced to 30 repeats every 5th frame
++    fr = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=r_frame_rate", "-of", "csv=p=0", master],
++                        capture_output=True, text=True).stdout.strip() or "30"
++    vf = f"fps={fr},format=yuv420p,setparams=color_primaries=bt709:color_trc=bt709:colorspace=bt709:range=tv"
+     if run(["ffmpeg", "-v", "error", "-y", "-i", master, "-vf", vf, *H264, out + ".part.mp4"], log):
+         return print(f"FAILED encode {r['name']} (see {log})")
+     os.replace(out + ".part.mp4", out)

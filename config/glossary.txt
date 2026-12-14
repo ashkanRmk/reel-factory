@@ -1,0 +1,73 @@
+# English technical terms kept in Latin script (one per line). Steers Whisper and the on-screen spelling check.
+AI
+prompt
+code editor
+codebase
+debugging
+troubleshooting
+technical debt
+CRUD
+Dashboard
+Panel
+Pagination
+Filter
+R&D
+PostgreSQL
+Cassandra
+ClickHouse
+Redis
+SSE
+SignalR
+WebSocket
+real-time
+Telegram
+over-engineering
+CI/CD
+Cloud
+Managed Databases
+Publish
+Assembly
+C#
+Java
+Python
+Compiler
+Flow
+Authentication
+RBAC
+Role-based
+Multi-tenancy
+Organization Policy
+Audit Log
+OIDC
+Machine Tokens
+Feasibility
+Spike
+agent
+YouTube
+Instagram
+Requirement Engineering
+System Design
+Architecture
+Scalable
+Distributed Systems
+Teamwork
+Leadership
+superpower
+Active Learner
+Happy Developer
+LLM
+API
+backend
+frontend
+deploy
+Docker
+Kubernetes
+Git
+GitHub
+Linux
+microservice
+monolith
+TypeScript
+JavaScript
+Go
+Rust

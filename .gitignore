@@ -1,0 +1,41 @@
+# project workspaces: source footage, transcripts, renders, deliverables (private, never in git)
+projects/
+assets-cache/
+.locks/
+
+# media anywhere (validation stills in docs/ are allowed)
+*.mp4
+*.mov
+*.m4v
+*.mkv
+*.webm
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.flac
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# local / per-machine settings and secrets
+config/local.json
+config/*.local.json
+.claude/settings.local.json
+.env
+.env.*
+
+# os / editors
+.DS_Store
+.idea/
+.vscode/
+
+# validation stills (frames from private footage)
+docs/validation/
+
+# personal dev-server config
+.claude/launch.json

@@ -1,0 +1,154 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/reel-plan@1",
+ "type": "object",
+ "required": [
+  "id",
+  "candidate",
+  "order",
+  "story",
+  "segments",
+  "roles",
+  "hooks",
+  "editorial",
+  "captions_fixes",
+  "mapping"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "candidate": {
+   "type": "string",
+   "minLength": 1
+  },
+  "order": {
+   "type": "integer"
+  },
+  "status": {
+   "type": "string"
+  },
+  "title": {
+   "type": "string"
+  },
+  "story": {
+   "type": "object",
+   "required": [
+    "structure",
+    "purpose",
+    "audience",
+    "takeaway",
+    "promise",
+    "delivers"
+   ],
+   "properties": {
+    "threads": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "opened",
+       "resolved_at"
+      ],
+      "properties": {}
+     }
+    }
+   }
+  },
+  "segments": {
+   "type": "array",
+   "items": {
+    "type": "array",
+    "items": {
+     "type": "integer"
+    },
+    "minItems": 2,
+    "maxItems": 2
+   },
+   "minItems": 1
+  },
+  "roles": {
+   "type": "array",
+   "items": {
+    "type": "string",
+    "minLength": 1
+   }
+  },
+  "hooks": {
+   "type": "object",
+   "required": [
+    "options",
+    "chosen"
+   ],
+   "properties": {
+    "options": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     }
+    },
+    "chosen": {
+     "type": "integer"
+    }
+   }
+  },
+  "editorial": {
+   "type": "object"
+  },
+  "captions_fixes": {
+   "type": "object"
+  },
+  "captions_hide": {
+   "type": "array",
+   "items": {}
+  },
+  "mapping": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "segment",
+     "tokens",
+     "start",
+     "end",
+     "role"
+    ],
+    "properties": {
+     "segment": {
+      "type": "integer"
+     },
+     "tokens": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "start": {
+      "type": "number"
+     },
+     "end": {
+      "type": "number"
+     },
+     "start_tc": {
+      "type": "string"
+     },
+     "end_tc": {
+      "type": "string"
+     },
+     "role": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "legacy": {
+   "type": "object"
+  }
+ }
+}

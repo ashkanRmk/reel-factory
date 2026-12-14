@@ -1,0 +1,248 @@
+{
+ "ghost_editor": "~/.claude/skills/ghost-editor",
+ "projects_dir": "projects",
+ "transcribe": {
+  "model": "mlx-community/whisper-large-v3-mlx",
+  "language": "fa",
+  "initial_prompt": "این یک ویدیوی فارسی درباره‌ی مهندسی نرم‌افزار، هوش مصنوعی و تکنولوژی است. اصطلاحات انگلیسی به همان شکل انگلیسی نوشته می‌شوند، مثل software engineering، AI، LLM، API، backend، frontend، deploy، prompt، agent، model.",
+  "terms": "config/terms-fa-en.tsv",
+  "glossary": "config/glossary.txt"
+ },
+ "analysis": {
+  "face_fps": 5,
+  "proxy_height": 540,
+  "sentence_gap": 0.9,
+  "paragraph_gap": 2.0,
+  "sentence_max_words": 28
+ },
+ "selection": {
+  "candidates_min": 15,
+  "candidates_max": 30,
+  "max_reels": 10,
+  "min_score": 7.0,
+  "min_axis": {
+   "hook": 6,
+   "coherence": 6,
+   "narrative": 6,
+   "payoff": 6
+  },
+  "duration": {
+   "min": 30,
+   "max": 90,
+   "hard_min": 25,
+   "hard_max": 95
+  },
+  "max_overlap": 0.15,
+  "weights": {
+   "hook": 0.25,
+   "coherence": 0.2,
+   "educational": 0.2,
+   "retention": 0.15,
+   "emotional": 0.1,
+   "shareability": 0.1
+  },
+  "min_score_100": 75,
+  "diversity": {
+   "max_same_structure": 3,
+   "max_same_tone": 4
+  }
+ },
+ "cut": {
+  "pre_roll": 0.12,
+  "post_roll": 0.28,
+  "max_pause": 0.8,
+  "silence_db": -38,
+  "silence_keep": 0.2,
+  "min_gap_keep": 0.06,
+  "join_fade": 0.015,
+  "tail_hold": 0.6,
+  "voice_lufs": -16,
+  "plate_crf": 10,
+  "tight_zoom": 1.125,
+  "join_default": "punch"
+ },
+ "reframe": {
+  "smooth_window": 1.2,
+  "dead_zone": 0.25,
+  "settle": 1.2,
+  "move_seconds": 1.0,
+  "min_hold": 4.0,
+  "eyes_y_tight": 0.34
+ },
+ "render": {
+  "concurrency": 1,
+  "hf_workers": 4,
+  "plate_concurrency": 2
+ },
+ "narrative": {
+  "structures": [
+   "problem>insight>solution",
+   "controversial-statement>argument>conclusion",
+   "question>exploration>answer",
+   "common-belief>contradiction>new-perspective",
+   "personal-experience>conflict>lesson",
+   "mistake>consequence>learning",
+   "unexpected-claim>evidence>revelation",
+   "curiosity-gap>development>payoff",
+   "before>after>transformation",
+   "observation>implication>question",
+   "myth>reality",
+   "strong-opinion>counterargument>takeaway",
+   "hook>context>development>tension>payoff>close"
+  ],
+  "roles": [
+   "hook",
+   "context",
+   "problem",
+   "development",
+   "evidence",
+   "tension",
+   "insight",
+   "counterpoint",
+   "payoff",
+   "close",
+   "question",
+   "story"
+  ],
+  "hook_options_min": 3,
+  "titles_min": 8,
+  "hook_max_seconds": 3.0,
+  "hook_strategies": [
+   "bold-claim",
+   "unexpected-opinion",
+   "relatable-frustration",
+   "surprising-question",
+   "counterintuitive-observation",
+   "emotional-statement",
+   "common-misconception",
+   "contradiction",
+   "curiosity-gap",
+   "specific-consequence",
+   "challenge-belief",
+   "professional-insight"
+  ],
+  "title_criteria": [
+   "curiosity",
+   "relevance",
+   "emotion",
+   "memorability",
+   "clarity",
+   "discussion",
+   "cover_readability",
+   "accuracy"
+  ],
+  "title_max_chars": 34,
+  "weak_title_openers": [
+   "آینده",
+   "تأثیر",
+   "مهارت‌های",
+   "مشکلات",
+   "یادگیری",
+   "تجربه",
+   "بررسی",
+   "معرفی",
+   "آموزش",
+   "نکات",
+   "درباره",
+   "نقش",
+   "اهمیت"
+  ],
+  "generic_cta": [
+   "لایک",
+   "فالو",
+   "سیو کن",
+   "کامنت بذار",
+   "کامنت کنید",
+   "شیر کن",
+   "لینک در بیو",
+   "follow",
+   "like"
+  ]
+ },
+ "quality": {
+  "rubric": {
+   "hook": 15,
+   "narrative": 15,
+   "retention": 15,
+   "payoff": 10,
+   "value": 10,
+   "curiosity": 10,
+   "visual": 10,
+   "title": 5,
+   "cover": 5,
+   "share": 5
+  },
+  "labels": {
+   "hook": "Hook strength",
+   "narrative": "Narrative coherence",
+   "retention": "Audience retention potential",
+   "payoff": "Strength of payoff",
+   "value": "Educational or emotional value",
+   "curiosity": "Curiosity and discussion potential",
+   "visual": "Visual creativity",
+   "title": "Title attractiveness",
+   "cover": "Cover attractiveness",
+   "share": "Shareability and save potential"
+  },
+  "strong": 85,
+  "revise": 75,
+  "max_rounds": 3,
+  "gates": {
+   "meaning_preserved": "No distortion of the speaker's original meaning",
+   "narrative_complete": "No incomplete narrative; every opened thread resolved",
+   "hook_title_honest": "No misleading hook or title",
+   "technically_accurate": "No inaccurate technical claim introduced through editing",
+   "typography_ok": "No broken Persian typography",
+   "sync_ok": "No severe audio or subtitle synchronisation issue",
+   "assets_licensed": "No unlicensed external asset"
+  },
+  "issue_kinds": [
+   "weak-hook",
+   "boring-section",
+   "missing-context",
+   "unresolved-thread",
+   "weak-conclusion",
+   "repetition",
+   "artificial-controversy",
+   "misleading-title",
+   "unnecessary-effect",
+   "generic-broll",
+   "visual-monotony",
+   "missed-opportunity",
+   "subtitle-problem",
+   "technical-inaccuracy",
+   "other"
+  ]
+ },
+ "assets": {
+  "dir": "assets-cache",
+  "licenses_ok": [
+   "CC0",
+   "PD",
+   "Public Domain",
+   "CC BY",
+   "CC BY-SA",
+   "CC BY 4.0",
+   "CC BY-SA 4.0",
+   "CC BY 3.0",
+   "CC BY-SA 3.0",
+   "CC BY 2.0",
+   "CC BY-SA 2.0",
+   "Pexels License",
+   "Mixkit License",
+   "own",
+   "official-press-kit",
+   "own-screenshot"
+  ],
+  "licenses_attribution": [
+   "CC BY",
+   "CC BY-SA",
+   "CC BY 4.0",
+   "CC BY-SA 4.0",
+   "CC BY 3.0",
+   "CC BY-SA 3.0",
+   "CC BY 2.0",
+   "CC BY-SA 2.0"
+  ]
+ }
+}

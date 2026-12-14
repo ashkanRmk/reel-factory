@@ -1,0 +1,182 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/content-review@1",
+ "type": "object",
+ "required": [
+  "reviews",
+  "batch"
+ ],
+ "properties": {
+  "reviews": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "candidate",
+     "decision",
+     "scores",
+     "evidence",
+     "weaknesses",
+     "revisions"
+    ],
+    "properties": {
+     "candidate": {
+      "type": "string",
+      "minLength": 1
+     },
+     "decision": {
+      "enum": [
+       "approve",
+       "revise",
+       "reject"
+      ]
+     },
+     "scores": {
+      "type": "object",
+      "additionalProperties": {
+       "type": "number",
+       "minimum": 0,
+       "maximum": 10
+      }
+     },
+     "evidence": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "claim",
+        "sentences"
+       ],
+       "properties": {
+        "claim": {
+         "type": "string",
+         "minLength": 1
+        },
+        "sentences": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         },
+         "minItems": 2,
+         "maxItems": 2
+        },
+        "quote": {
+         "type": "string"
+        }
+       }
+      },
+      "minItems": 1
+     },
+     "weaknesses": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "revisions": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "what",
+        "how"
+       ],
+       "properties": {
+        "what": {
+         "type": "string",
+         "minLength": 1
+        },
+        "how": {
+         "type": "string",
+         "minLength": 1
+        }
+       }
+      }
+     },
+     "alt_hooks": {
+      "type": "array",
+      "items": {
+       "type": "object",
+       "required": [
+        "line"
+       ],
+       "properties": {
+        "line": {
+         "type": "string",
+         "minLength": 1
+        },
+        "sentences": {
+         "type": "array",
+         "items": {
+          "type": "integer"
+         },
+         "minItems": 2,
+         "maxItems": 2
+        },
+        "strategy": {
+         "type": "string"
+        },
+        "why": {
+         "type": "string"
+        }
+       }
+      }
+     },
+     "missing_context": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "verification": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     },
+     "summary": {
+      "type": "string"
+     }
+    }
+   },
+   "minItems": 1
+  },
+  "batch": {
+   "type": "object",
+   "required": [
+    "diversity",
+    "summary"
+   ],
+   "properties": {
+    "diversity": {
+     "type": "string",
+     "minLength": 1
+    },
+    "redundant": {
+     "type": "array",
+     "items": {
+      "type": "array",
+      "items": {
+       "type": "string",
+       "minLength": 1
+      }
+     }
+    },
+    "summary": {
+     "type": "string",
+     "minLength": 1
+    },
+    "missing": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  }
+ }
+}

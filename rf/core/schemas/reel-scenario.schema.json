@@ -1,0 +1,171 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/reel-scenario@1",
+ "type": "object",
+ "required": [
+  "id",
+  "title",
+  "topic",
+  "structure",
+  "audience",
+  "segments",
+  "hook_options",
+  "hook_chosen",
+  "takeaway",
+  "payoff",
+  "rationale"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^c[0-9]+[a-z]?$"
+  },
+  "title": {
+   "type": "string",
+   "minLength": 1
+  },
+  "topic": {
+   "type": "string",
+   "minLength": 1
+  },
+  "structure": {
+   "type": "string",
+   "minLength": 1
+  },
+  "tone": {
+   "type": "string"
+  },
+  "audience": {
+   "type": "string",
+   "minLength": 1
+  },
+  "objective": {
+   "type": "string"
+  },
+  "segments": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "sentences",
+     "role"
+    ],
+    "properties": {
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "role": {
+      "type": "string",
+      "minLength": 1
+     },
+     "why": {
+      "type": "string"
+     },
+     "drop": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      }
+     },
+     "start": {
+      "type": "number"
+     },
+     "end": {
+      "type": "number"
+     },
+     "start_tc": {
+      "type": "string"
+     },
+     "end_tc": {
+      "type": "string"
+     },
+     "quote": {
+      "type": "string"
+     }
+    }
+   },
+   "minItems": 1
+  },
+  "reorder_why": {
+   "type": "string"
+  },
+  "hook_options": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "strategy",
+     "line"
+    ],
+    "properties": {
+     "strategy": {
+      "type": "string",
+      "minLength": 1
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "minItems": 2,
+      "maxItems": 2
+     },
+     "line": {
+      "type": "string",
+      "minLength": 1
+     },
+     "why": {
+      "type": "string"
+     }
+    }
+   },
+   "minItems": 3
+  },
+  "hook_chosen": {
+   "type": "integer"
+  },
+  "takeaway": {
+   "type": "string",
+   "minLength": 1
+  },
+  "payoff": {
+   "type": "string",
+   "minLength": 1
+  },
+  "rationale": {
+   "type": "string",
+   "minLength": 1
+  },
+  "risks": {
+   "type": "string"
+  },
+  "title_direction": {
+   "type": "string"
+  },
+  "scores": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "number",
+    "minimum": 0,
+    "maximum": 10
+   }
+  },
+  "expected_duration": {
+   "type": "number"
+  },
+  "revision_of": {
+   "type": "string"
+  },
+  "addresses": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

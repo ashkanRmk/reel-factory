@@ -1,0 +1,1009 @@
+{
+ "ghost_editor": "~/.claude/skills/ghost-editor",
+ "generated_by": "rf capabilities",
+ "usable": {
+  "style_packs": {
+   "clean-os": {
+    "label": "Clean OS",
+    "from": "recipes/clean-os",
+    "suits": "reflective or explanatory talk, calm educational storytelling, personal stories",
+    "tone": [
+     "reflective",
+     "calm",
+     "educational",
+     "personal"
+    ],
+    "caption_mode": "color",
+    "page_cap_s": 2.5
+   },
+   "swiss-grid": {
+    "label": "Swiss Grid",
+    "from": "recipes/swiss-grid",
+    "suits": "strong opinions, controversial statements, myth vs reality, crisp arguments",
+    "tone": [
+     "provocative",
+     "confident",
+     "analytical"
+    ],
+    "caption_mode": "fill",
+    "page_cap_s": 2.8
+   },
+   "kinetic-doc": {
+    "label": "Kinetic Doc",
+    "from": "recipes/kinetic-doc",
+    "suits": "dramatic claims, confessions, turning points, emotional peaks",
+    "tone": [
+     "dramatic",
+     "emotional",
+     "provocative"
+    ],
+    "caption_mode": "fill",
+    "page_cap_s": 3.0
+   },
+   "data-story": {
+    "label": "Data Story",
+    "from": "recipes/data-story",
+    "suits": "numbers, comparisons of quantities, time and speed claims, statistics the speaker gives",
+    "tone": [
+     "analytical",
+     "educational"
+    ],
+    "caption_mode": "color",
+    "page_cap_s": 4.0
+   },
+   "step-deck": {
+    "label": "Step Deck",
+    "from": "recipes/step-deck",
+    "suits": "practical recommendations, how-to, numbered advice, checklists",
+    "tone": [
+     "practical",
+     "educational",
+     "confident"
+    ],
+    "caption_mode": "color",
+    "page_cap_s": 3.0
+   },
+   "hologram-hud": {
+    "label": "Hologram HUD",
+    "from": "recipes/hologram-hud",
+    "suits": "future-oriented technical topics, AI systems, architecture, what is coming",
+    "tone": [
+     "futuristic",
+     "technical",
+     "analytical"
+    ],
+    "caption_mode": "fill",
+    "page_cap_s": 3.5
+   },
+   "whiteboard": {
+    "label": "Whiteboard",
+    "from": "recipes/whiteboard",
+    "suits": "technical explanations, mechanisms, architecture and flows drawn step by step",
+    "tone": [
+     "educational",
+     "technical",
+     "calm"
+    ],
+    "caption_mode": "fill",
+    "page_cap_s": 4.0
+   },
+   "editorial": {
+    "label": "Face RESULT editorial",
+    "from": "recipes/result-podcast (Face RESULT)",
+    "suits": "emotional, reflective, human topics; quiet moments that need space; no grade, the picture as shot",
+    "tone": [
+     "emotional",
+     "reflective",
+     "personal",
+     "calm"
+    ],
+    "caption_mode": "color",
+    "page_cap_s": 3.0
+   },
+   "product-page": {
+    "label": "Product Page",
+    "from": "recipes/product-page",
+    "suits": "software and AI tool reviews, a named product, features, a workflow in a real interface",
+    "tone": [
+     "practical",
+     "enthusiastic",
+     "technical"
+    ],
+    "caption_mode": "color",
+    "page_cap_s": 3.0
+   },
+   "stan-style": {
+    "label": "Stan Style",
+    "from": "recipes/stan-style (scripts/lib/stan.mjs)",
+    "suits": "AI tools and developer workflows shown as UI panels, prompts, terminals and code",
+    "tone": [
+     "technical",
+     "practical",
+     "enthusiastic"
+    ],
+    "caption_mode": "fill",
+    "page_cap_s": 3.0
+   }
+  },
+  "components": {
+   "broll": "a licensed still / clip that shows exactly what is said",
+   "chart": "bars grown as the values are said (a source is required)",
+   "code": "an editor window typing real code",
+   "compare": "two sides: myth / reality, before / after, A / B (with a strike-through)",
+   "counter": "a spoken figure counting up to its value",
+   "diagram": "nodes and arrows drawn as they are said (flow, row, cycle)",
+   "hook": "the promise line above the head in the first seconds",
+   "kinetic": "the speaker's own words, word by word, big (page or top band)",
+   "list": "numbered points landing on the words that say them",
+   "number": "a figure the speaker says, big",
+   "quote": "a full-screen pull quote of the exact words said",
+   "statement": "one distilled sentence on a full page (or a question with ؟)",
+   "term": "an English term as engineers write it + its Persian gloss",
+   "ui": "a generic app window with a prompt and answers (labelled illustration)"
+  },
+  "joins": {
+   "punch": "framing changes across the join (default)",
+   "flash": "a short paper flash",
+   "cut": "plain cut",
+   "cover": "a component spans the join"
+  },
+  "caption_modes": {
+   "color": "the word lights in the accent",
+   "fill": "the accent sweeps through the word in reading direction"
+  },
+  "cover_templates": [
+   "poster",
+   "metaphor",
+   "question",
+   "versus",
+   "strike",
+   "number",
+   "diagram",
+   "terminal",
+   "photo",
+   "type"
+  ],
+  "cover_icons": [
+   "bolt",
+   "brain",
+   "bug",
+   "bulb",
+   "camera",
+   "chart-down",
+   "chart-up",
+   "check",
+   "chip",
+   "clock",
+   "cloud",
+   "code",
+   "compass",
+   "cross",
+   "cursor",
+   "eye",
+   "flame",
+   "gear",
+   "heart",
+   "hourglass",
+   "infinity",
+   "key",
+   "keyboard",
+   "ladder",
+   "layers",
+   "lock",
+   "mask",
+   "mountain",
+   "puzzle",
+   "question",
+   "robot",
+   "rocket",
+   "seed",
+   "server",
+   "stairs",
+   "swap",
+   "target",
+   "terminal",
+   "trophy",
+   "user",
+   "users"
+  ],
+  "sfx": {
+   "whoosh": [
+    "cinematic-drone-swell",
+    "cinematic-film-flash",
+    "cinematic-rumble-riser",
+    "riser-1",
+    "tech-digital-whoosh",
+    "tech-glitch-2",
+    "whoosh-1",
+    "whoosh-2",
+    "whoosh-3",
+    "whoosh-cine",
+    "whoosh-reverse"
+   ],
+   "ui": [
+    "click-1",
+    "ding-1",
+    "pop-1",
+    "pop-2",
+    "pop-3",
+    "send-swoosh",
+    "shutter-1",
+    "tech-camera-flash",
+    "tech-glitch-1",
+    "tech-keyboard-burst",
+    "tech-notification-2",
+    "tech-ui-confirm",
+    "tech-ui-error",
+    "tick-1",
+    "typing-1"
+   ],
+   "impact": [
+    "cinematic-cine-hit",
+    "cinematic-deep-boom",
+    "cinematic-heartbeat",
+    "glitch-hit",
+    "impact-1",
+    "impact-2",
+    "kaching-1",
+    "wood-hit"
+   ],
+   "meme": [
+    "air-horn",
+    "bike-honk",
+    "buzzer-1",
+    "cartoon-zip",
+    "cricket-chirp",
+    "dark-sting",
+    "deep-boom",
+    "error-beep",
+    "glass-break",
+    "gong-hit",
+    "group-ooh",
+    "huh-voice",
+    "metal-clang",
+    "oh-no-voice",
+    "oof-voice",
+    "piano-sting",
+    "reaction-applause-short",
+    "reaction-boing",
+    "reaction-cartoon-pop",
+    "reaction-crowd-boo",
+    "reaction-crowd-laugh",
+    "reaction-ding-ding",
+    "reaction-drum-roll",
+    "reaction-fail-trombone",
+    "reaction-gasp",
+    "reaction-rimshot",
+    "reaction-slide-whistle",
+    "reaction-tape-rewind",
+    "tada",
+    "vinyl-scratch",
+    "violin-sad",
+    "whip-crack",
+    "wow-voice"
+   ],
+   "foley": [
+    "alarm-bell",
+    "marker-scribble",
+    "paper-flip",
+    "paper-riffle",
+    "pencil-write",
+    "wood-plane",
+    "wood-sanding",
+    "wood-saw"
+   ],
+   "ambience": [
+    "wood-ambience"
+   ],
+   "riser": [
+    "riser-short",
+    "swell-short"
+   ]
+  },
+  "music": [
+   "a-baby-story",
+   "a-new-life",
+   "brainiac",
+   "chillax",
+   "classical-7",
+   "comical",
+   "cyberpunk-city",
+   "deep-techno-ambience",
+   "digital-clouds",
+   "drawing-the-sky",
+   "forest-mist-whispers",
+   "happy-times",
+   "infinity",
+   "keeping-fit",
+   "life-is-a-dream",
+   "lo-fi-02",
+   "miss-you",
+   "silent-descent",
+   "sleepy-cat",
+   "staring-at-the-night-sky",
+   "the-long-road",
+   "vastness",
+   "vocal-percussions"
+  ],
+  "asset_sources": {
+   "wikimedia": "Commons, author + licence recorded, no key",
+   "pexels": "stock clips, Pexels licence, no key",
+   "add": "your own screenshot / press kit / recording with source + licence"
+  }
+ },
+ "ghost_inventory": {
+  "recipes": [
+   {
+    "id": "caption-news",
+    "about": "Caption News",
+    "builders": [
+     "captionnews.py"
+    ],
+    "calls": [
+     "beat",
+     "bug",
+     "build",
+     "cap",
+     "doc",
+     "grid",
+     "nid",
+     "plates",
+     "ruled_list",
+     "set",
+     "sfx",
+     "slam",
+     "source",
+     "sting",
+     "track",
+     "tween",
+     "wipe"
+    ],
+    "catalog_elements": 11,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); needs matte"
+   },
+   {
+    "id": "clean-os",
+    "about": "Clean OS: talking head edited like an Apple ad that lives inside your phone",
+    "builders": [
+     "cleanos.py",
+     "kit.py"
+    ],
+    "calls": [
+     "add",
+     "block",
+     "build",
+     "captions",
+     "card_text",
+     "checks",
+     "chest",
+     "figma",
+     "hero",
+     "hide",
+     "key",
+     "pen",
+     "scene",
+     "top",
+     "xf"
+    ],
+    "catalog_elements": 172,
+    "needs": [],
+    "status": "experimental",
+    "rtl": false,
+    "pack": "clean-os"
+   },
+   {
+    "id": "data-story",
+    "about": "Data Story",
+    "builders": [
+     "datastory.py"
+    ],
+    "calls": [
+     "bar",
+     "bars",
+     "box",
+     "build",
+     "captions",
+     "cell",
+     "check_budgets",
+     "day_grid",
+     "dot",
+     "fill",
+     "hand",
+     "hatch",
+     "heart",
+     "img",
+     "leader",
+     "mono",
+     "note",
+     "page",
+     "picture",
+     "plot_frame",
+     "print_",
+     "push",
+     "ring",
+     "strike",
+     "stroke",
+     "sub",
+     "talk",
+     "title",
+     "type",
+     "under",
+     "wave"
+    ],
+    "catalog_elements": 10,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": "data-story"
+   },
+   {
+    "id": "explainer-vector",
+    "about": "Vector explainer: a narrated story drawn live in one continuous world",
+    "builders": [],
+    "calls": [],
+    "catalog_elements": 0,
+    "needs": [
+     "elevenlabs"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); needs elevenlabs"
+   },
+   {
+    "id": "halftone-dossier",
+    "about": "Halftone Dossier",
+    "builders": [
+     "dossier.py"
+    ],
+    "calls": [
+     "add",
+     "beat",
+     "behind",
+     "board",
+     "build",
+     "captions",
+     "card",
+     "chips",
+     "ell",
+     "face",
+     "face_stamp",
+     "flash",
+     "font",
+     "headline",
+     "ht",
+     "ht_png",
+     "keys",
+     "mugshot",
+     "nid",
+     "notifications",
+     "numeral",
+     "path",
+     "photo_exhibit",
+     "poly",
+     "pop",
+     "pushin",
+     "rise",
+     "rrect",
+     "sfx",
+     "shake",
+     "space_grid",
+     "stamp",
+     "style",
+     "svg",
+     "task_verdict",
+     "text",
+     "tset",
+     "tween",
+     "weight",
+     "wipes",
+     "word_t"
+    ],
+    "catalog_elements": 17,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); needs matte"
+   },
+   {
+    "id": "hologram-hud",
+    "about": "Hologram HUD",
+    "builders": [
+     "hologramhud.py"
+    ],
+    "calls": [
+     "beam",
+     "build",
+     "cam",
+     "card",
+     "chip",
+     "face",
+     "glitch",
+     "image",
+     "lock",
+     "marker",
+     "obj",
+     "pad_spin",
+     "scene",
+     "sfx",
+     "status",
+     "sub",
+     "title",
+     "when"
+    ],
+    "catalog_elements": 12,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": "hologram-hud"
+   },
+   {
+    "id": "kinetic-doc",
+    "about": "Kinetic doc",
+    "builders": [
+     "kdoc.py"
+    ],
+    "calls": [
+     "build",
+     "burst",
+     "captions",
+     "check_budgets",
+     "counter",
+     "erase",
+     "label",
+     "mark",
+     "metrics",
+     "pace",
+     "page",
+     "picture",
+     "polaroids",
+     "punch",
+     "quiet",
+     "sound",
+     "strike",
+     "swap",
+     "view",
+     "xf"
+    ],
+    "catalog_elements": 54,
+    "needs": [],
+    "status": "stable",
+    "rtl": false,
+    "pack": "kinetic-doc"
+   },
+   {
+    "id": "news-package",
+    "about": "News Package",
+    "builders": [
+     "newspackage.py"
+    ],
+    "calls": [
+     "accent_cards",
+     "add",
+     "beat",
+     "bracket",
+     "build",
+     "card",
+     "cells",
+     "check_rows",
+     "corner_tag",
+     "document",
+     "eyebrow",
+     "face",
+     "face_strap",
+     "flap_board",
+     "id",
+     "key",
+     "origin",
+     "plate_svg",
+     "plates",
+     "proportion",
+     "push_text",
+     "rundown",
+     "sfx",
+     "stamp",
+     "sting",
+     "strap_clip",
+     "strap_svg",
+     "threshold",
+     "tset",
+     "tween",
+     "wipe"
+    ],
+    "catalog_elements": 12,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); needs matte"
+   },
+   {
+    "id": "pov-montage",
+    "about": "POV montage: first-person footage cut into a story, with the editorial motion layer on top",
+    "builders": [],
+    "calls": [],
+    "catalog_elements": 0,
+    "needs": [
+     "matte"
+    ],
+    "status": "experimental",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); needs matte"
+   },
+   {
+    "id": "product-page",
+    "about": "Product page",
+    "builders": [
+     "fontwidths.py",
+     "productpage.py"
+    ],
+    "calls": [
+     "app_icon",
+     "art_page",
+     "bset",
+     "build",
+     "camera",
+     "cap_html",
+     "clip",
+     "draw_on",
+     "face_beat",
+     "fade_in",
+     "fade_out",
+     "falter",
+     "fit",
+     "fromto",
+     "full_page",
+     "gallery",
+     "hook",
+     "hop",
+     "loop",
+     "lut",
+     "page_title",
+     "phone_hops",
+     "pills",
+     "press",
+     "rise_page",
+     "rows_off",
+     "samples",
+     "shrink_tile",
+     "split",
+     "trk",
+     "tset",
+     "tw",
+     "ui_page",
+     "veil",
+     "video",
+     "whip_pages",
+     "wtimes"
+    ],
+    "catalog_elements": 49,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": "product-page"
+   },
+   {
+    "id": "result-podcast",
+    "about": "RESULT: a warm podcast-style edit with paper, film and handwriting",
+    "builders": [
+     "faceresult.py"
+    ],
+    "calls": [
+     "build",
+     "captions",
+     "draw",
+     "hide",
+     "polaroid",
+     "pop",
+     "prop",
+     "punch",
+     "scene",
+     "show",
+     "stamp",
+     "still",
+     "video",
+     "view",
+     "words_in",
+     "write",
+     "xf"
+    ],
+    "catalog_elements": 129,
+    "needs": [],
+    "status": "experimental",
+    "rtl": false,
+    "pack": "editorial"
+   },
+   {
+    "id": "seoul-list",
+    "about": "Seoul list: a voice-over list over fast B-roll, two type families, phone-UI stickers, an iMessage outro",
+    "builders": [
+     "seoul.py"
+    ],
+    "calls": [],
+    "catalog_elements": 87,
+    "needs": [
+     "matte"
+    ],
+    "status": "experimental",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); needs matte"
+   },
+   {
+    "id": "stan-style",
+    "about": "Stan style: a seated tool tutorial with screen recordings on top",
+    "builders": [],
+    "calls": [],
+    "catalog_elements": 15,
+    "needs": [
+     "matte"
+    ],
+    "status": "experimental",
+    "rtl": false,
+    "pack": "stan-style"
+   },
+   {
+    "id": "step-deck",
+    "about": "Step Deck",
+    "builders": [
+     "stepdeck.py"
+    ],
+    "calls": [
+     "add_keys",
+     "beat",
+     "blur_out",
+     "box_grow",
+     "broll",
+     "build",
+     "card_close",
+     "card_open",
+     "card_words",
+     "counter",
+     "crown",
+     "disk",
+     "face",
+     "flicker",
+     "jump",
+     "keyword",
+     "layout",
+     "montage",
+     "navy",
+     "nid",
+     "once",
+     "page",
+     "panel",
+     "plates",
+     "pop_in",
+     "push_out",
+     "rack",
+     "sfx",
+     "states",
+     "step",
+     "svg_close",
+     "svg_open",
+     "take",
+     "text_line",
+     "title",
+     "tset",
+     "tween",
+     "when"
+    ],
+    "catalog_elements": 33,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": "step-deck"
+   },
+   {
+    "id": "swiss-grid",
+    "about": "Swiss Grid",
+    "builders": [
+     "swissgrid.py"
+    ],
+    "calls": [
+     "bar",
+     "bset",
+     "build",
+     "card",
+     "counter",
+     "dot",
+     "exception",
+     "face_world",
+     "group",
+     "guides",
+     "head_span",
+     "knife",
+     "minute_grid",
+     "modules",
+     "note_row",
+     "numeral",
+     "picture",
+     "rule",
+     "said",
+     "samples",
+     "sfx",
+     "slab",
+     "text",
+     "trk",
+     "tset",
+     "tw",
+     "width"
+    ],
+    "catalog_elements": 14,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": "swiss-grid"
+   },
+   {
+    "id": "tactile-paper",
+    "about": "Tactile paper",
+    "builders": [
+     "props.py",
+     "tactile.py"
+    ],
+    "calls": [
+     "arrow",
+     "bake",
+     "blur",
+     "build",
+     "camera",
+     "captions",
+     "close_camera",
+     "comp",
+     "ellipse",
+     "face_scene",
+     "gobo",
+     "ground",
+     "image",
+     "label",
+     "paper_scene",
+     "push_camera",
+     "reveal",
+     "rise",
+     "sheet",
+     "slide",
+     "title",
+     "turn",
+     "underline",
+     "unfurl"
+    ],
+    "catalog_elements": 51,
+    "needs": [],
+    "status": "stable",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); no external services"
+   },
+   {
+    "id": "telestrator",
+    "about": "Telestrator",
+    "builders": [
+     "telestrator.py"
+    ],
+    "calls": [
+     "at",
+     "beat",
+     "board",
+     "build",
+     "chalk",
+     "clock",
+     "close",
+     "face_on",
+     "flip",
+     "freeze",
+     "html",
+     "label",
+     "live_scene",
+     "marker",
+     "mode",
+     "nid",
+     "ring",
+     "sfx",
+     "split",
+     "spot",
+     "stamp",
+     "subs",
+     "tset",
+     "tween",
+     "wipe",
+     "zone"
+    ],
+    "catalog_elements": 22,
+    "needs": [
+     "matte"
+    ],
+    "status": "stable",
+    "rtl": false,
+    "pack": null,
+    "adapt": "not adapted yet: its look would become a pack in brand/styles.json (+ components in rf/builder.py if it needs a new kind of scene); needs matte"
+   },
+   {
+    "id": "whiteboard",
+    "about": "Whiteboard: a marker board draws each thought over the speaker's talking head",
+    "builders": [
+     "board.py"
+    ],
+    "calls": [
+     "build",
+     "check_budgets",
+     "draw",
+     "page",
+     "split_k",
+     "write",
+     "xf"
+    ],
+    "catalog_elements": 61,
+    "needs": [],
+    "status": "experimental",
+    "rtl": false,
+    "pack": "whiteboard"
+   }
+  ],
+  "presets": {
+   "cinematic": {
+    "about": "Cinematic doc: film look (grade, grain, vignette), black-and-white B-roll stills with slow pushes, editorial captions whose keywords turn into a glowing serif i",
+    "accent": "#E7C27A",
+    "captions": "editorial"
+   },
+   "clean": {
+    "about": "Business talking head, Hormozi-restrained: bold mixed-case captions with one keyword colour, punch-in snaps, rare cards in the band, few sounds, no music.",
+    "accent": "#FFD23F",
+    "captions": "clean"
+   },
+   "editorial": {
+    "about": "Editorial motion (the Gen Z reference): lowercase blur-in captions with a light previous line, tilted accent pill tags, highlight wipes, full-screen scenes over",
+    "accent": "#D13F34",
+    "captions": "editorial"
+   },
+   "kinetic": {
+    "about": "Kinetic type: full-screen word-by-word typography on a solid colour, a camera that glides from word to word, keywords big in the accent, the speaker shrinks int",
+    "accent": "#FF5A1F",
+    "captions": "editorial"
+   },
+   "launch": {
+    "about": "Product launch: dark UI windows with typed prompts, phone frames, cursor clicks, glitch transitions, mono labels, violet accent, upbeat electronic bed.",
+    "accent": "#7C5CFF",
+    "captions": "editorial"
+   },
+   "meme": {
+    "about": "Meme energy: outline captions, reaction memes/emoji in the slot next to the head, chips and big cards in the band, punchy reaction sounds.",
+    "accent": "#FFD166",
+    "captions": "house"
+   },
+   "pop": {
+    "about": "Pop magazine: giant condensed display words BEHIND the speaker (cut-out matte), uppercase captions with a hot colour box on keywords, bold colour-block scenes, ",
+    "accent": "#FF2E88",
+    "captions": "editorial"
+   }
+  },
+  "transitions": [],
+  "caption_templates": [
+   "line-focus",
+   "neo-minimal",
+   "karaoke-fill"
+  ]
+ }
+}

@@ -1,0 +1,110 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/publishing-plan@1",
+ "type": "object",
+ "required": [
+  "titles",
+  "cover",
+  "caption",
+  "rationale"
+ ],
+ "properties": {
+  "titles": {
+   "type": "object",
+   "required": [
+    "options",
+    "chosen"
+   ],
+   "properties": {
+    "options": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "text",
+       "scores"
+      ],
+      "properties": {
+       "text": {
+        "type": "string",
+        "minLength": 1
+       },
+       "scores": {
+        "type": "object",
+        "additionalProperties": {
+         "type": "number",
+         "minimum": 0,
+         "maximum": 10
+        }
+       },
+       "why": {
+        "type": "string"
+       }
+      }
+     },
+     "minItems": 8
+    },
+    "chosen": {
+     "type": "integer"
+    },
+    "why": {
+     "type": "string"
+    }
+   }
+  },
+  "cover": {
+   "type": "object",
+   "required": [
+    "template",
+    "title"
+   ],
+   "properties": {
+    "template": {
+     "type": "string",
+     "minLength": 1
+    },
+    "title": {
+     "type": "string",
+     "minLength": 1
+    },
+    "kicker": {
+     "type": "string"
+    },
+    "visual": {
+     "type": "object"
+    }
+   }
+  },
+  "caption": {
+   "type": "object",
+   "required": [
+    "text",
+    "hashtags"
+   ],
+   "properties": {
+    "text": {
+     "type": "string",
+     "minLength": 1
+    },
+    "hashtags": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "pattern": "^#"
+     },
+     "maxItems": 5
+    }
+   }
+  },
+  "rationale": {
+   "type": "string",
+   "minLength": 1
+  },
+  "consistency_check": {
+   "type": "string"
+  },
+  "title_in_video": {
+   "type": "boolean"
+  }
+ }
+}

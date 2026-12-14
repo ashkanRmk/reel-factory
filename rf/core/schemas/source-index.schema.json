@@ -1,0 +1,33 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/source-index@1",
+ "type": "object",
+ "required": [
+  "sentences",
+  "digest",
+  "tokens",
+  "duration"
+ ],
+ "properties": {
+  "sentences": {
+   "type": "integer"
+  },
+  "tokens": {
+   "type": "integer"
+  },
+  "duration": {
+   "type": "number"
+  },
+  "digest": {
+   "type": "string",
+   "minLength": 1
+  },
+  "paragraphs": {
+   "type": "integer"
+  },
+  "search": {
+   "type": "string",
+   "minLength": 1
+  }
+ }
+}

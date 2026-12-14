@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8">
+<style>
+%FONTS%
+html, body { margin: 0; }
+body { width: 1080px; height: 1920px; overflow: hidden; background: %BG%; color: %INK%; font-family: "Brand", sans-serif;
+       letter-spacing: 0; text-rendering: optimizeLegibility; position: relative; }
+/* Swiss grid: 6 columns between 90 px margins; hairlines only */
+.grid { position: absolute; inset: 0; background-image: linear-gradient(to left, rgba(10,10,11,.045) 2px, transparent 2px);
+        background-size: 150px 100%; background-position: right 90px top 0; }
+.top { position: absolute; right: 90px; left: 90px; top: 300px; display: flex; align-items: center; gap: 20px;
+       font-size: 34px; font-weight: 500; }
+.top i { width: 22px; height: 22px; background: %ACC%; display: inline-block; }
+.top .k { flex: 1; }
+.top .no { font-weight: 800; }
+.rule { position: absolute; right: 90px; left: 90px; top: 380px; height: 4px; background: %INK%; }
+/* the title sits in the middle 1080x1350 (the 4:5 profile-grid crop) and mostly inside the central square */
+#box { position: absolute; right: 90px; left: 120px; top: 470px; height: 900px; display: flex; align-items: flex-start; }
+#t { font-size: 150px; font-weight: 800; line-height: 1.24; margin: 0; text-wrap: balance; text-align: right; width: 100%; }
+#t .lt { font-weight: 700; font-size: .9em; }
+#t .em { color: %ACC%; }
+.foot { position: absolute; right: 90px; left: 90px; bottom: 300px; display: flex; justify-content: space-between;
+        font-size: 30px; font-weight: 500; color: %MUTE%; }
+.foot .h { direction: ltr; }
+</style></head><body>
+<div class="grid"></div>
+<div class="top"><i></i><span class="k">%KICKER%</span><span class="no">%NO%</span></div>
+<div class="rule"></div>
+<div id="box"><h1 id="t">%TITLE%</h1></div>
+<div class="foot"><span>%FOOT%</span><span class="h">%HANDLE%</span></div>
+<script>
+// shrink the title until it fits the box in at most 4 lines (called once the fonts are loaded)
+window.fit = function () {
+  const t = document.getElementById("t"), box = document.getElementById("box");
+  let s = 150;
+  const lines = () => Math.round(t.getBoundingClientRect().height / (s * 1.24));
+  while ((t.scrollHeight > box.clientHeight || lines() > 4 || t.scrollWidth > box.clientWidth) && s > 64) { s -= 4; t.style.fontSize = s + "px"; }
+  return { size: s, lines: lines(), overflow: t.scrollHeight > box.clientHeight || t.scrollWidth > box.clientWidth };
+};
+</script>
+</body></html>

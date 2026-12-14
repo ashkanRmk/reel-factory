@@ -1,0 +1,23 @@
+{
+ "_comment": "Model profiles per runtime and role. Preferences, not equivalences. Override any entry in config/models.local.json (untracked), then run `rf adapters generate` so the native agent files pick it up. Codex ids are checked against ~/.codex/models_cache.json by `rf models`.",
+ "claude-code": {
+  "default": {"model": "sonnet", "effort": "medium"},
+  "orchestrator": {"model": "sonnet", "effort": "medium"},
+  "content-strategist": {"model": "opus", "effort": "high"},
+  "content-critic": {"model": "opus", "effort": "high"},
+  "creative-director": {"model": "opus", "effort": "high"},
+  "video-producer": {"model": "sonnet", "effort": "medium"},
+  "publishing-designer": {"model": "sonnet", "effort": "high"},
+  "quality-reviewer": {"model": "sonnet", "effort": "high", "escalate": {"model": "opus", "effort": "high"}}
+ },
+ "codex": {
+  "default": {"model": "gpt-6.2-sol", "effort": "medium"},
+  "orchestrator": {"model": "gpt-6.2-sol", "effort": "medium"},
+  "content-strategist": {"model": "gpt-6.3-astra", "effort": "xhigh"},
+  "content-critic": {"model": "gpt-6.3-astra", "effort": "high"},
+  "creative-director": {"model": "gpt-6.3-astra", "effort": "xhigh"},
+  "video-producer": {"model": "gpt-6.2-sol", "effort": "medium"},
+  "publishing-designer": {"model": "gpt-6.2-sol", "effort": "high"},
+  "quality-reviewer": {"model": "gpt-6.1-terra", "effort": "high", "escalate": {"model": "gpt-6.3-astra", "effort": "high"}}
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/quality-report@1",
+ "type": "object",
+ "required": [
+  "status",
+  "creative",
+  "technical",
+  "inspection",
+  "issues",
+  "unverified",
+  "summary"
+ ],
+ "properties": {
+  "status": {
+   "enum": [
+    "approved",
+    "revise",
+    "manual-review"
+   ]
+  },
+  "creative": {
+   "type": "object",
+   "required": [
+    "scores",
+    "assessment"
+   ],
+   "properties": {
+    "scores": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 10
+     }
+    },
+    "assessment": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "technical": {
+   "type": "object",
+   "required": [
+    "assessment",
+    "checks"
+   ],
+   "properties": {
+    "assessment": {
+     "type": "string",
+     "minLength": 1
+    },
+    "checks": {
+     "type": "object"
+    }
+   }
+  },
+  "inspection": {
+   "type": "object",
+   "required": [
+    "methods",
+    "media"
+   ],
+   "properties": {
+    "methods": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "metadata",
+       "contact-sheet",
+       "sampled-frames",
+       "full-video",
+       "audio-analysis",
+       "retranscription",
+       "subtitle-check",
+       "deterministic-qa",
+       "cover-image"
+      ]
+     },
+     "minItems": 1
+    },
+    "media": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "minItems": 1
+    },
+    "limitations": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "issues": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "component",
+     "severity",
+     "stage",
+     "problem",
+     "fix",
+     "evidence"
+    ],
+    "properties": {
+     "component": {
+      "enum": [
+       "hook",
+       "narrative",
+       "pacing",
+       "visual",
+       "motion",
+       "broll",
+       "subtitles",
+       "typography",
+       "audio",
+       "video",
+       "cover",
+       "title",
+       "caption",
+       "meaning",
+       "asset"
+      ]
+     },
+     "severity": {
+      "enum": [
+       "blocker",
+       "major",
+       "minor"
+      ]
+     },
+     "stage": {
+      "enum": [
+       "narrative",
+       "visual",
+       "assets",
+       "publishing",
+       "production",
+       "subtitles",
+       "content-plan"
+      ]
+     },
+     "problem": {
+      "type": "string",
+      "minLength": 1
+     },
+     "fix": {
+      "type": "string",
+      "minLength": 1
+     },
+     "evidence": {
+      "type": "string",
+      "minLength": 1
+     },
+     "at": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "unverified": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "summary": {
+   "type": "string",
+   "minLength": 1
+  },
+  "meaning_preserved": {
+   "type": "boolean"
+  }
+ }
+}

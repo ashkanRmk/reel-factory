@@ -1,0 +1,100 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/pipeline-state@1",
+ "type": "object",
+ "required": [
+  "schema",
+  "project",
+  "mode",
+  "stages"
+ ],
+ "properties": {
+  "schema": {
+   "const": "rf/pipeline-state@1"
+  },
+  "project": {
+   "type": "string",
+   "minLength": 1
+  },
+  "mode": {
+   "enum": [
+    "autonomous",
+    "supervised",
+    "collaborative"
+   ]
+  },
+  "mode_note": {
+   "type": "string"
+  },
+  "stages": {
+   "type": "object",
+   "additionalProperties": {
+    "type": "object",
+    "required": [
+     "status"
+    ],
+    "properties": {
+     "status": {
+      "enum": [
+       "running",
+       "done",
+       "failed",
+       "interrupted"
+      ]
+     },
+     "fingerprint": {
+      "type": "string"
+     },
+     "attempts": {
+      "type": "integer"
+     },
+     "runtime": {
+      "type": "string"
+     },
+     "model": {
+      "type": "string"
+     },
+     "pid": {
+      "type": "integer"
+     },
+     "host": {
+      "type": "string"
+     },
+     "started": {
+      "type": "string"
+     },
+     "finished": {
+      "type": "string"
+     },
+     "seconds": {
+      "type": "number"
+     },
+     "error": {
+      "type": "string"
+     },
+     "outputs": {
+      "type": "object"
+     },
+     "cache": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "lease": {
+   "type": [
+    "object",
+    "null"
+   ]
+  },
+  "metrics": {
+   "type": "object"
+  },
+  "history": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  }
+ }
+}

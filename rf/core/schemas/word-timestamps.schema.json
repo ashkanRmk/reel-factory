@@ -1,0 +1,28 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/word-timestamps@1",
+ "type": "array",
+ "items": {
+  "type": "object",
+  "required": [
+   "w",
+   "s",
+   "e"
+  ],
+  "properties": {
+   "w": {
+    "type": "string"
+   },
+   "s": {
+    "type": "number"
+   },
+   "e": {
+    "type": "number"
+   },
+   "p": {
+    "type": "number"
+   }
+  }
+ },
+ "minItems": 1
+}

@@ -1,0 +1,349 @@
+{
+ "_about": "Style packs for PersianReel: each one is an RTL-safe adaptation of a Ghost Editor visual language, inside the personal brand (Estedad + Inter, the handle, the accent family). A reel picks one base style (plan.style.id) and may mix in at most one more for chosen beats (beat.style). Pick for the content, never for rotation. The capability registry (rf capabilities) lists which Ghost recipe each one comes from and which components suit it.",
+ "clean-os": {
+  "from": "recipes/clean-os",
+  "label": "Clean OS",
+  "suits": "reflective or explanatory talk, calm educational storytelling, personal stories",
+  "tone": [
+   "reflective",
+   "calm",
+   "educational",
+   "personal"
+  ],
+  "card": "paper",
+  "radius": 28,
+  "page_bg": "plain",
+  "accent": null,
+  "caption": {
+   "mode": "color",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.24,
+   "out": 0.16,
+   "ease_in": "power3.out",
+   "ease_out": "power2.in",
+   "rise": 18,
+   "blur": 10
+  },
+  "sound": {
+   "ui": "tick-1",
+   "card": "pop-2",
+   "page": "tech-digital-whoosh",
+   "join": null
+  },
+  "page_cap": 2.5
+ },
+ "swiss-grid": {
+  "from": "recipes/swiss-grid",
+  "label": "Swiss Grid",
+  "suits": "strong opinions, controversial statements, myth vs reality, crisp arguments",
+  "tone": [
+   "provocative",
+   "confident",
+   "analytical"
+  ],
+  "card": "ink",
+  "radius": 4,
+  "page_bg": "grid",
+  "accent": null,
+  "caption": {
+   "mode": "fill",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.18,
+   "out": 0.12,
+   "ease_in": "power4.out",
+   "ease_out": "power2.in",
+   "rise": 0,
+   "blur": 0,
+   "wipe": true
+  },
+  "sound": {
+   "ui": "tick-1",
+   "card": "click-1",
+   "page": "tech-digital-whoosh",
+   "join": "tick-1"
+  },
+  "page_cap": 2.8
+ },
+ "kinetic-doc": {
+  "from": "recipes/kinetic-doc",
+  "label": "Kinetic Doc",
+  "suits": "dramatic claims, confessions, turning points, emotional peaks",
+  "tone": [
+   "dramatic",
+   "emotional",
+   "provocative"
+  ],
+  "card": "ink",
+  "radius": 0,
+  "page_bg": "ink",
+  "accent": "#E5402F",
+  "caption": {
+   "mode": "fill",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.16,
+   "out": 0.1,
+   "ease_in": "expo.out",
+   "ease_out": "power3.in",
+   "rise": 30,
+   "blur": 0,
+   "punch": true
+  },
+  "sound": {
+   "ui": "tick-1",
+   "card": "click-1",
+   "page": "tech-digital-whoosh",
+   "join": "tick-1"
+  },
+  "page_cap": 3.0
+ },
+ "data-story": {
+  "from": "recipes/data-story",
+  "label": "Data Story",
+  "suits": "numbers, comparisons of quantities, time and speed claims, statistics the speaker gives",
+  "tone": [
+   "analytical",
+   "educational"
+  ],
+  "card": "paper",
+  "radius": 18,
+  "page_bg": "paper-lines",
+  "accent": "#2F6FDE",
+  "caption": {
+   "mode": "color",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.3,
+   "out": 0.16,
+   "ease_in": "power2.out",
+   "ease_out": "power2.in",
+   "rise": 12,
+   "blur": 4,
+   "draw": true
+  },
+  "sound": {
+   "ui": "pencil-write",
+   "card": "paper-flip",
+   "page": "paper-flip",
+   "join": null
+  },
+  "page_cap": 4.0
+ },
+ "step-deck": {
+  "from": "recipes/step-deck",
+  "label": "Step Deck",
+  "suits": "practical recommendations, how-to, numbered advice, checklists",
+  "tone": [
+   "practical",
+   "educational",
+   "confident"
+  ],
+  "card": "navy",
+  "radius": 22,
+  "page_bg": "navy",
+  "accent": "#FFB547",
+  "caption": {
+   "mode": "color",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.22,
+   "out": 0.14,
+   "ease_in": "back.out(1.4)",
+   "ease_out": "power2.in",
+   "rise": 26,
+   "blur": 0
+  },
+  "sound": {
+   "ui": "pop-1",
+   "card": "pop-2",
+   "page": "tech-digital-whoosh",
+   "join": "pop-1"
+  },
+  "page_cap": 3.0
+ },
+ "hologram-hud": {
+  "from": "recipes/hologram-hud",
+  "label": "Hologram HUD",
+  "suits": "future-oriented technical topics, AI systems, architecture, what is coming",
+  "tone": [
+   "futuristic",
+   "technical",
+   "analytical"
+  ],
+  "card": "hud",
+  "radius": 6,
+  "page_bg": "hud",
+  "accent": "#5CE1E6",
+  "caption": {
+   "mode": "fill",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.26,
+   "out": 0.14,
+   "ease_in": "power3.out",
+   "ease_out": "power2.in",
+   "rise": 0,
+   "blur": 6,
+   "scan": true
+  },
+  "sound": {
+   "ui": "tech-digital-whoosh",
+   "card": "tick-1",
+   "page": "tech-digital-whoosh",
+   "join": "tick-1"
+  },
+  "page_cap": 3.5
+ },
+ "whiteboard": {
+  "from": "recipes/whiteboard",
+  "label": "Whiteboard",
+  "suits": "technical explanations, mechanisms, architecture and flows drawn step by step",
+  "tone": [
+   "educational",
+   "technical",
+   "calm"
+  ],
+  "card": "board",
+  "radius": 14,
+  "page_bg": "board",
+  "accent": "#E2784B",
+  "caption": {
+   "mode": "fill",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.3,
+   "out": 0.16,
+   "ease_in": "power2.out",
+   "ease_out": "power2.in",
+   "rise": 0,
+   "blur": 0,
+   "draw": true
+  },
+  "sound": {
+   "ui": "marker-scribble",
+   "card": "marker-scribble",
+   "page": "paper-flip",
+   "join": null
+  },
+  "page_cap": 4.0
+ },
+ "editorial": {
+  "from": "recipes/result-podcast (Face RESULT)",
+  "label": "Face RESULT editorial",
+  "suits": "emotional, reflective, human topics; quiet moments that need space; no grade, the picture as shot",
+  "tone": [
+   "emotional",
+   "reflective",
+   "personal",
+   "calm"
+  ],
+  "card": "glass",
+  "radius": 20,
+  "page_bg": "ink",
+  "accent": "#F2C14E",
+  "caption": {
+   "mode": "color",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.4,
+   "out": 0.24,
+   "ease_in": "power2.out",
+   "ease_out": "power1.in",
+   "rise": 10,
+   "blur": 14
+  },
+  "sound": {
+   "ui": null,
+   "card": null,
+   "page": null,
+   "join": null
+  },
+  "page_cap": 3.0
+ },
+ "product-page": {
+  "from": "recipes/product-page",
+  "label": "Product Page",
+  "suits": "software and AI tool reviews, a named product, features, a workflow in a real interface",
+  "tone": [
+   "practical",
+   "enthusiastic",
+   "technical"
+  ],
+  "card": "paper",
+  "radius": 30,
+  "page_bg": "plain",
+  "accent": "#7C5CFF",
+  "caption": {
+   "mode": "color",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.26,
+   "out": 0.16,
+   "ease_in": "power3.out",
+   "ease_out": "power2.in",
+   "rise": 30,
+   "blur": 8
+  },
+  "sound": {
+   "ui": "click-1",
+   "card": "pop-2",
+   "page": "tech-digital-whoosh",
+   "join": "click-1"
+  },
+  "page_cap": 3.0
+ },
+ "stan-style": {
+  "from": "recipes/stan-style (scripts/lib/stan.mjs)",
+  "label": "Stan Style",
+  "suits": "AI tools and developer workflows shown as UI panels, prompts, terminals and code",
+  "tone": [
+   "technical",
+   "practical",
+   "enthusiastic"
+  ],
+  "card": "dark",
+  "radius": 22,
+  "page_bg": "dark",
+  "accent": "#7CF29A",
+  "caption": {
+   "mode": "fill",
+   "upcoming": 0.72,
+   "box": false
+  },
+  "motion": {
+   "in": 0.22,
+   "out": 0.14,
+   "ease_in": "power3.out",
+   "ease_out": "power2.in",
+   "rise": 22,
+   "blur": 6
+  },
+  "sound": {
+   "ui": "typing-1",
+   "card": "pop-1",
+   "page": "tech-digital-whoosh",
+   "join": "click-1"
+  },
+  "page_cap": 3.0
+ }
+}

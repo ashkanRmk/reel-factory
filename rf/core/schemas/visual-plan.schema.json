@@ -1,0 +1,186 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/visual-plan@1",
+ "type": "object",
+ "required": [
+  "style",
+  "beats",
+  "joins",
+  "framing",
+  "captions",
+  "direction"
+ ],
+ "properties": {
+  "style": {
+   "type": "object",
+   "required": [
+    "id",
+    "why"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "mix": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     },
+     "maxItems": 1
+    },
+    "why": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "beats": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "type",
+     "from",
+     "to",
+     "purpose",
+     "why"
+    ],
+    "properties": {
+     "type": {
+      "type": "string",
+      "minLength": 1
+     },
+     "from": {
+      "type": "integer"
+     },
+     "to": {
+      "type": "integer"
+     },
+     "purpose": {
+      "type": "string",
+      "minLength": 1
+     },
+     "why": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  },
+  "joins": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "after",
+     "style"
+    ],
+    "properties": {
+     "after": {
+      "type": "integer"
+     },
+     "style": {
+      "enum": [
+       "punch",
+       "flash",
+       "cut",
+       "cover"
+      ]
+     },
+     "why": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "framing": {
+   "type": "object"
+  },
+  "captions": {
+   "type": "object"
+  },
+  "uses_title": {
+   "type": "boolean"
+  },
+  "editorial_visuals": {
+   "type": "string"
+  },
+  "direction": {
+   "type": "object",
+   "required": [
+    "rationale",
+    "identity",
+    "rhythm",
+    "subtitles",
+    "sound",
+    "transitions",
+    "fallbacks"
+   ],
+   "properties": {
+    "rationale": {
+     "type": "string",
+     "minLength": 1
+    },
+    "identity": {
+     "type": "string",
+     "minLength": 1
+    },
+    "rhythm": {
+     "type": "string",
+     "minLength": 1
+    },
+    "subtitles": {
+     "type": "string",
+     "minLength": 1
+    },
+    "sound": {
+     "type": "string",
+     "minLength": 1
+    },
+    "transitions": {
+     "type": "string",
+     "minLength": 1
+    },
+    "setups_payoffs": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     }
+    },
+    "prerequisites": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "fallbacks": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "beat",
+       "fallback"
+      ],
+      "properties": {}
+     }
+    },
+    "custom_components": {
+     "type": "array",
+     "items": {
+      "type": "object"
+     }
+    },
+    "capabilities_considered": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    }
+   }
+  }
+ }
+}

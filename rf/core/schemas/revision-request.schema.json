@@ -1,0 +1,93 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/revision-request@1",
+ "type": "object",
+ "required": [
+  "id",
+  "aspect",
+  "note",
+  "route",
+  "status",
+  "by"
+ ],
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "reel": {
+   "type": [
+    "string",
+    "null"
+   ]
+  },
+  "aspect": {
+   "enum": [
+    "scenario",
+    "hook",
+    "visual",
+    "scene",
+    "subtitles",
+    "title",
+    "cover",
+    "caption",
+    "style",
+    "asset",
+    "production",
+    "narrative",
+    "other"
+   ]
+  },
+  "note": {
+   "type": "string",
+   "minLength": 1
+  },
+  "route": {
+   "type": "object",
+   "required": [
+    "role",
+    "stage"
+   ],
+   "properties": {
+    "role": {
+     "enum": [
+      "content-strategist",
+      "content-critic",
+      "creative-director",
+      "video-producer",
+      "publishing-designer",
+      "quality-reviewer",
+      "orchestrator",
+      "tool",
+      "user",
+      "legacy-import"
+     ]
+    },
+    "stage": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "status": {
+   "enum": [
+    "open",
+    "done",
+    "cancelled"
+   ]
+  },
+  "by": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source": {
+   "type": "string"
+  },
+  "resolved_by": {
+   "type": "string"
+  },
+  "permanent": {
+   "type": "boolean"
+  }
+ }
+}

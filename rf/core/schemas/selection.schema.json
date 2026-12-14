@@ -1,0 +1,67 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/selection@1",
+ "type": "object",
+ "required": [
+  "status",
+  "selected"
+ ],
+ "properties": {
+  "status": {
+   "enum": [
+    "proposed",
+    "approved",
+    "changes"
+   ]
+  },
+  "selected": {
+   "type": "array",
+   "items": {
+    "type": "object",
+    "required": [
+     "id",
+     "order"
+    ],
+    "properties": {
+     "id": {
+      "type": "string",
+      "minLength": 1
+     },
+     "order": {
+      "type": "integer"
+     },
+     "rid": {
+      "type": "string"
+     },
+     "score": {
+      "type": "number"
+     },
+     "duration": {
+      "type": "number"
+     },
+     "title": {
+      "type": "string"
+     },
+     "topic": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "rejected": {
+   "type": "array",
+   "items": {
+    "type": "object"
+   }
+  },
+  "notes": {
+   "type": "string"
+  },
+  "review_version": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  }
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/source-metadata@1",
+ "type": "object",
+ "required": [
+  "source",
+  "source_sig",
+  "probe",
+  "fps"
+ ],
+ "properties": {
+  "source": {
+   "type": "string",
+   "minLength": 1
+  },
+  "source_sig": {
+   "type": "string",
+   "minLength": 1
+  },
+  "fps": {
+   "type": "number"
+  },
+  "probe": {
+   "type": "object",
+   "required": [
+    "duration",
+    "width",
+    "height",
+    "fps"
+   ],
+   "properties": {
+    "duration": {
+     "type": "number"
+    },
+    "width": {
+     "type": "integer"
+    },
+    "height": {
+     "type": "integer"
+    },
+    "fps": {
+     "type": "number"
+    }
+   }
+  }
+ }
+}

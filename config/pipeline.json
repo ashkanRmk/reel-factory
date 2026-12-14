@@ -1,0 +1,55 @@
+{
+ "_comment": "The V3 workflow policy: modes and their checkpoints, revision routing, loop bounds and resource limits. The stage graph itself is code (rf/core/pipeline.py); docs/architecture-v3.md draws it.",
+ "default_mode": "supervised",
+ "lease_minutes": 20,
+ "checkpoints": {
+  "scenario-approval": {"modes": ["supervised", "collaborative"], "ask": "Approve the candidate scenarios (after the independent critique) in the dashboard, or say which to keep."},
+  "narrative-approval": {"modes": ["collaborative"], "ask": "Approve this reel's hook and scenario structure."},
+  "visual-approval": {"modes": ["collaborative"], "ask": "Approve this reel's creative direction, storyboard and B-roll."},
+  "packaging-approval": {"modes": ["collaborative"], "ask": "Approve this reel's title and cover direction."},
+  "preview-approval": {"modes": ["supervised", "collaborative", "autonomous-never"], "ask": "Watch the preview and approve it, its packaging only, or ask for a change."}
+ },
+ "routing": {
+  "aspects": {
+   "scenario": {"role": "content-strategist", "stage": "narrative"},
+   "narrative": {"role": "content-strategist", "stage": "narrative"},
+   "hook": {"role": "content-strategist", "stage": "narrative"},
+   "visual": {"role": "creative-director", "stage": "visual"},
+   "style": {"role": "creative-director", "stage": "visual"},
+   "scene": {"role": "creative-director", "stage": "visual"},
+   "asset": {"role": "video-producer", "stage": "assets"},
+   "subtitles": {"role": "video-producer", "stage": "production"},
+   "production": {"role": "video-producer", "stage": "production"},
+   "title": {"role": "publishing-designer", "stage": "publishing"},
+   "cover": {"role": "publishing-designer", "stage": "publishing"},
+   "caption": {"role": "publishing-designer", "stage": "publishing"},
+   "other": {"role": "orchestrator", "stage": "narrative"}
+  },
+  "stages": {
+   "content-plan": "content-strategist",
+   "narrative": "content-strategist",
+   "visual": "creative-director",
+   "assets": "video-producer",
+   "production": "video-producer",
+   "subtitles": "video-producer",
+   "publishing": "publishing-designer"
+  },
+  "plan_review_issue_kinds": {
+   "weak-hook": "narrative", "boring-section": "narrative", "missing-context": "narrative", "unresolved-thread": "narrative",
+   "weak-conclusion": "narrative", "repetition": "narrative", "artificial-controversy": "narrative", "technical-inaccuracy": "narrative",
+   "misleading-title": "publishing", "unnecessary-effect": "visual", "generic-broll": "visual", "visual-monotony": "visual",
+   "missed-opportunity": "visual", "subtitle-problem": "narrative", "other": "narrative"
+  }
+ },
+ "loops": {
+  "content_review_rounds": 3,
+  "plan_review_rounds": 3,
+  "quality_rounds": 2,
+  "stage_attempts": 3
+ },
+ "resources": {
+  "content_planning_parallel": 1,
+  "reel_preparation_parallel": 2,
+  "heavy_render_parallel": 1
+ }
+}

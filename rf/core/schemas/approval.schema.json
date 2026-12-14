@@ -1,0 +1,50 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/approval@1",
+ "type": "object",
+ "required": [
+  "checkpoint",
+  "subject",
+  "status",
+  "by"
+ ],
+ "properties": {
+  "checkpoint": {
+   "type": "string",
+   "minLength": 1
+  },
+  "subject": {
+   "type": "object",
+   "required": [
+    "kind",
+    "fingerprint"
+   ],
+   "properties": {}
+  },
+  "status": {
+   "enum": [
+    "approved",
+    "changes",
+    "rejected"
+   ]
+  },
+  "by": {
+   "enum": [
+    "user",
+    "policy"
+   ]
+  },
+  "note": {
+   "type": "string"
+  },
+  "ids": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "mode": {
+   "type": "string"
+  }
+ }
+}

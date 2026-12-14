@@ -1,0 +1,138 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "rf/envelope@1",
+ "type": "object",
+ "required": [
+  "schema",
+  "meta",
+  "data"
+ ],
+ "properties": {
+  "schema": {
+   "type": "string",
+   "pattern": "^rf/[a-z-]+@[0-9]+$"
+  },
+  "meta": {
+   "type": "object",
+   "required": [
+    "project",
+    "kind",
+    "version",
+    "role",
+    "runtime",
+    "inputs",
+    "fingerprint",
+    "created",
+    "validation"
+   ],
+   "properties": {
+    "project": {
+     "type": "string",
+     "minLength": 1
+    },
+    "reel": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "kind": {
+     "type": "string",
+     "minLength": 1
+    },
+    "version": {
+     "type": "integer",
+     "minimum": 1
+    },
+    "role": {
+     "enum": [
+      "content-strategist",
+      "content-critic",
+      "creative-director",
+      "video-producer",
+      "publishing-designer",
+      "quality-reviewer",
+      "orchestrator",
+      "tool",
+      "user",
+      "legacy-import"
+     ]
+    },
+    "runtime": {
+     "type": "string",
+     "minLength": 1
+    },
+    "model": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "inputs": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "kind",
+       "fingerprint"
+      ],
+      "properties": {
+       "kind": {
+        "type": "string",
+        "minLength": 1
+       },
+       "reel": {
+        "type": [
+         "string",
+         "null"
+        ]
+       },
+       "version": {
+        "type": [
+         "integer",
+         "null"
+        ]
+       },
+       "fingerprint": {
+        "type": "string",
+        "minLength": 1
+       }
+      }
+     }
+    },
+    "fingerprint": {
+     "type": "string",
+     "minLength": 1
+    },
+    "data_hash": {
+     "type": "string",
+     "minLength": 1
+    },
+    "created": {
+     "type": "string",
+     "minLength": 1
+    },
+    "validation": {
+     "enum": [
+      "valid"
+     ]
+    },
+    "resolves": {
+     "type": "array",
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
+    "note": {
+     "type": "string"
+    }
+   }
+  },
+  "data": {
+   "type": "object"
+  }
+ },
+ "additionalProperties": false,
+ "title": "Versioned artifact envelope"
+}

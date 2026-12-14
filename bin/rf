@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+# reel-factory CLI: runs rf/cli.py in the skill's own venv (mlx-whisper, opencv, playwright)
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+export PATH="$HOME/.venvs/media/bin:/opt/homebrew/opt/ffmpeg-full/bin:$PATH"
+PYTHONPATH="$ROOT${PYTHONPATH:+:$PYTHONPATH}" exec "$ROOT/.venv/bin/python" -m rf.cli "$@"

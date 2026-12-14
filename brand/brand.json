@@ -1,0 +1,43 @@
+{
+  "name": "reel-factory personal brand",
+  "inspired_by": ["Clean OS (Ghost Editor)", "Swiss Grid (Ghost Editor)"],
+  "handle": "",
+  "colors": {
+    "ink": "#0A0A0B",
+    "paper": "#F3F0EA",
+    "white": "#FFFFFF",
+    "mute": "#8A867F",
+    "accent": "#E2784B"
+  },
+  "type": {
+    "family": "Brand",
+    "fa": {"300": "estedad-arabic-300-normal.woff2", "400": "estedad-arabic-400-normal.woff2", "500": "estedad-arabic-500-normal.woff2",
+           "700": "estedad-arabic-700-normal.woff2", "800": "estedad-arabic-800-normal.woff2"},
+    "latin": {"400": "inter-latin-400-normal.woff2", "500": "inter-latin-500-normal.woff2", "600": "inter-latin-600-normal.woff2",
+              "700": "inter-latin-700-normal.woff2"},
+    "caption_size": 60,
+    "caption_weight": 700,
+    "latin_scale": 0.94
+  },
+  "grid": {"columns": 6, "margin": 90, "gutter": 24, "right_ui_inset": 150},
+  "captions": {
+    "max_words": 4,
+    "max_chars": 26,
+    "gap_break": 0.35,
+    "hold_max": 0.6,
+    "box": false,
+    "min_top": 1180,
+    "max_bottom": 1490
+  },
+  "motion": {"in": 0.22, "out": 0.14, "ease_in": "power3.out", "ease_out": "power2.in", "rise": 18, "blur": 10},
+  "look": {
+    "grade": "none",
+    "filters": "none",
+    "beauty": "none",
+    "face_ai": "none",
+    "grain": false,
+    "push": 0.0
+  },
+  "sound": {"ui": "tick-1", "card": "pop-2", "page": "tech-digital-whoosh", "music": null},
+  "cover": {"bg": "#F3F0EA", "ink": "#0A0A0B", "accent": "#E2784B"}
+}
